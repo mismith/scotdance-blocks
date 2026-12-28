@@ -1,6 +1,9 @@
 {
   "name": "scotdance-blocks",
   "compatibility_date": "2026-02-16",
+  "routes": [{ "pattern": "blocks.scotdance.app", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false,
   "assets": {
     "directory": "./dist",
     "not_found_handling": "single-page-application",
